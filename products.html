@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>สินค้า | TechZone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">
+        Tech<span>Zone</span>
+    </a>
+
+    <ul class="nav-menu">
+
+        <li>
+            <a href="index.html">
+                หน้าแรก
+            </a>
+        </li>
+
+        <li>
+            <a href="products.html" class="active">
+                สินค้า
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html">
+                ติดต่อเรา
+            </a>
+        </li>
+
+    </ul>
+
+    <button class="cart-btn" onclick="showCart()">
+        🛒 ตะกร้า <span id="cartCount">0</span>
+    </button>
+
+</nav>
+
+</header>
+
+
+<main>
+
+<section class="page-header">
+
+    <span class="badge">
+        OUR PRODUCTS
+    </span>
+
+    <h1>
+        สินค้าของเรา
+    </h1>
+
+    <p>
+        อุปกรณ์คอมพิวเตอร์และ Gaming Gear
+        สำหรับทุกความต้องการ
+    </p>
+
+</section>
+
+
+<section class="products-section">
+
+
+<div class="categories">
+
+    <button onclick="filterProducts('all')">
+        ทั้งหมด
+    </button>
+
+    <button onclick="filterProducts('cpu')">
+        CPU
+    </button>
+
+    <button onclick="filterProducts('gpu')">
+        การ์ดจอ
+    </button>
+
+    <button onclick="filterProducts('ram')">
+        RAM
+    </button>
+
+    <button onclick="filterProducts('gear')">
+        Gaming Gear
+    </button>
+
+</div>
+
+
+<div class="product-grid">
+
+
+<!-- CPU -->
+
+<div class="product-card" data-category="cpu">
+
+    <div class="product-image">
+        🧠
+    </div>
+
+    <h3>
+        Performance CPU X1
+    </h3>
+
+    <p>
+        CPU สำหรับ Gaming
+        และงานประสิทธิภาพสูง
+    </p>
+
+    <div class="price">
+        ฿8,990
+    </div>
+
+    <button onclick="addCart('Performance CPU X1')">
+        เพิ่มลงตะกร้า
+    </button>
+
+</div>
+
+
+<!-- GPU -->
+
+<div class="product-card" data-category="gpu">
+
+    <div class="product-image">
+        🎨
+    </div>
+
+    <h3>
+        RTX Gaming GPU
+    </h3>
+
+    <p>
+        การ์ดจอสำหรับ Gaming
+        ระดับสูง
+    </p>
+
+    <div class="price">
+        ฿19,990
+    </div>
+
+    <button onclick="addCart('RTX Gaming GPU')">
+        เพิ่มลงตะกร้า
+    </button>
+
+</div>
+
+
+<!-- RAM -->
+
+<div class="product-card" data-category="ram">
+
+    <div class="product-image">
+        💾
+    </div>
+
+    <h3>
+        DDR5 32GB RGB
+    </h3>
+
+    <p>
+        RAM ความเร็วสูง
+        พร้อมไฟ RGB
+    </p>
+
+    <div class="price">
+        ฿3,490
+    </div>
+
+    <button onclick="addCart('DDR5 32GB RGB')">
+        เพิ่มลงตะกร้า
+    </button>
+
+</div>
+
+
+<!-- Keyboard -->
+
+<div class="product-card" data-category="gear">
+
+    <div class="product-image">
+        ⌨️
+    </div>
+
+    <h3>
+        Mechanical Keyboard
+    </h3>
+
+    <p>
+        คีย์บอร์ด Mechanical
+        สำหรับ Gaming
+    </p>
+
+    <div class="price">
+        ฿2,290
+    </div>
+
+    <button onclick="addCart('Mechanical Keyboard')">
+        เพิ่มลงตะกร้า
+    </button>
+
+</div>
+
+
+<!-- Mouse -->
+
+<div class="product-card" data-category="gear">
+
+    <div class="product-image">
+        🖱️
+    </div>
+
+    <h3>
+        Pro Gaming Mouse
+    </h3>
+
+    <p>
+        เมาส์ Gaming น้ำหนักเบา
+        ตอบสนองรวดเร็ว
+    </p>
+
+    <div class="price">
+        ฿1,590
+    </div>
+
+    <button onclick="addCart('Pro Gaming Mouse')">
+        เพิ่มลงตะกร้า
+    </button>
+
+</div>
+
+
+<!-- Headset -->
+
+<div class="product-card" data-category="gear">
+
+    <div class="product-image">
+        🎧
+    </div>
+
+    <h3>
+        Gaming Headset
+    </h3>
+
+    <p>
+        หูฟัง Gaming
+        พร้อมไมโครโฟน
+    </p>
+
+    <div class="price">
+        ฿2,990
+    </div>
+
+    <button onclick="addCart('Gaming Headset')">
+        เพิ่มลงตะกร้า
+    </button>
+
+</div>
+
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <p>
+        © 2026 TechZone Computer Store
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
